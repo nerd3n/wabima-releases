@@ -8,15 +8,15 @@
   <a href="README.en.md" lang="en">English</a>
 </p>
 
-## Скачать Wabima 1.4.0
+## Скачать Wabima 1.4.1
 
 | Система | Установщик |
 | --- | --- |
-| Windows x64 | [Скачать .exe](https://github.com/nerd3n/wabima-releases/releases/download/v1.4.0/Wabima-Setup-1.4.0-win64.exe) |
-| Debian 12 amd64 | [Скачать .deb](https://github.com/nerd3n/wabima-releases/releases/download/v1.4.0/wabima_1.4.0_amd64.deb) |
-| Arch Linux и CachyOS x86_64 | [Скачать .pkg.tar.zst](https://github.com/nerd3n/wabima-releases/releases/download/v1.4.0/wabima-bin-1.4.0-1-x86_64.pkg.tar.zst) |
+| Windows x64 | [Скачать .exe](https://github.com/nerd3n/wabima-releases/releases/download/v1.4.1/Wabima-Setup-1.4.1-win64.exe) |
+| Debian 12 amd64 | [Скачать .deb](https://github.com/nerd3n/wabima-releases/releases/download/v1.4.1/wabima_1.4.1_amd64.deb) |
+| Arch Linux и CachyOS x86_64 | [Скачать .pkg.tar.zst](https://github.com/nerd3n/wabima-releases/releases/download/v1.4.1/wabima-bin-1.4.1-1-x86_64.pkg.tar.zst) |
 
-Инструкции по установке, список изменений и SHA-256 находятся в [релизе 1.4.0](https://github.com/nerd3n/wabima-releases/releases/tag/v1.4.0).
+Инструкции по установке, список изменений и SHA-256 находятся в [релизе 1.4.1](https://github.com/nerd3n/wabima-releases/releases/tag/v1.4.1).
 
 ## Как устроен браузер
 
